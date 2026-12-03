@@ -1,10 +1,10 @@
-# 🤖 IBM AI-Analyst Portfolio
+#  IBM AI-Analyst Portfolio
 
 This repository contains a comprehensive collection of machine learning models and data analysis tasks completed during the IBM AI Analyst program. 
 
 This project features practical Python implementations of supervised and unsupervised learning algorithms, including regression, classification, clustering, association rules, and dimensionality reduction, bridging theoretical data science concepts with hands-on coding.
 
-# ✨ Features
+#  Features
 
 Predict continuous variables using Linear Regression
 
@@ -24,7 +24,7 @@ Reduce dataset dimensionality using Principal Component Analysis (PCA)
 
 Visualize dendrograms, clusters, and confusion matrices using Matplotlib
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 Python 3
 
@@ -38,7 +38,7 @@ MLxtend (for Association Rules)
 
 Jupyter Notebook / Google Colab
 
-# 🚀 Programming & Data Concepts Practiced
+#  Programming & Data Concepts Practiced
 This project demonstrates the use of:
 
 Data pre-processing and standardization (StandardScaler)
